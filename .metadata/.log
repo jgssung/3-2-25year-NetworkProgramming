@@ -1,0 +1,99 @@
+!SESSION 2025-10-23 13:52:26.856 -----------------------------------------------
+eclipse.buildId=4.37.0.20250905-1455
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=ko_KR
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2025-10-23 13:52:33.526
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-10-23 13:52:34.085
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.31.0 (615) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-10-23 13:52:53.289
+!MESSAGE Logback config file: C:\Users\jgssu\OneDrive - 한밭대학교\바탕 화면\eclipsWS\NetworkProgramming\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-10-23 13:53:11.489
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\jgssu'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+!SESSION 2025-10-23 13:53:48.010 -----------------------------------------------
+eclipse.buildId=4.37.0.20250905-1455
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=ko_KR
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2025-10-23 13:53:57.561
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-10-23 13:53:58.124
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.31.0 (615) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-10-23 13:54:01.410
+!MESSAGE Logback config file: C:\Users\jgssu\OneDrive - 한밭대학교\바탕 화면\eclipsWS\NetworkProgramming\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-10-23 13:54:17.902
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\jgssu'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.equinox.p2.director 2 10054 2025-10-23 13:59:59.501
+!MESSAGE Cannot complete the install because of a conflicting dependency.
+!SUBENTRY 1 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE Software being installed: artificial_root 1.0.0.v1761195532113
+!SUBENTRY 1 org.eclipse.equinox.p2.director 4 1 2025-10-23 13:59:59.501
+!MESSAGE Only one of the following can be installed at once: 
+!SUBENTRY 2 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE Common EPP Bundle 4.38.0.20251009-0700 (org.eclipse.epp.package.common 4.38.0.20251009-0700)
+!SUBENTRY 2 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE Common EPP Bundle 4.37.0.20250905-1455 (org.eclipse.epp.package.common 4.37.0.20250905-1455)
+!SUBENTRY 1 org.eclipse.equinox.p2.director 4 1 2025-10-23 13:59:59.501
+!MESSAGE Cannot satisfy dependency:
+!SUBENTRY 2 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE From: artificial_root 1.0.0.v1761195532113
+!SUBENTRY 2 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE To: org.eclipse.equinox.p2.iu; epp.package.jee [4.37.0,4.38.0)
+!SUBENTRY 1 org.eclipse.equinox.p2.director 4 1 2025-10-23 13:59:59.501
+!MESSAGE Cannot satisfy dependency:
+!SUBENTRY 2 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE From: artificial_root 1.0.0.v1761195532113
+!SUBENTRY 2 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE To: org.eclipse.equinox.p2.iu; org.eclipse.epp.package.common [4.38.0,5.0.0)
+!SUBENTRY 1 org.eclipse.equinox.p2.director 4 1 2025-10-23 13:59:59.501
+!MESSAGE Cannot satisfy dependency:
+!SUBENTRY 2 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE From: Eclipse IDE for Enterprise Java and Web Developers 4.37.0.20250905-1455 (epp.package.jee 4.37.0.20250905-1455)
+!SUBENTRY 2 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE To: org.eclipse.equinox.p2.iu; org.eclipse.epp.package.common.feature.feature.group [4.37.0.20250905-1455,4.37.0.20250905-1455]
+!SUBENTRY 1 org.eclipse.equinox.p2.director 4 1 2025-10-23 13:59:59.501
+!MESSAGE Cannot satisfy dependency:
+!SUBENTRY 2 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE From: Eclipse Packaging Project Common Feature 4.37.0.20250905-1455 (org.eclipse.epp.package.common.feature.feature.group 4.37.0.20250905-1455)
+!SUBENTRY 2 org.eclipse.equinox.p2.director 4 0 2025-10-23 13:59:59.501
+!MESSAGE To: org.eclipse.equinox.p2.iu; org.eclipse.epp.package.common [4.37.0.20250905-1455,4.37.0.20250905-1455]
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-10-23 14:15:37.945
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jakartaee/application-client_9.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-10-23 14:15:37.949
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jakartaee/jobXML_2_0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-10-23 14:15:37.952
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jakartaee/beans_3_0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-10-23 14:15:37.954
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jaxb/bindingschema_3_0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-10-23 14:15:37.979
+!MESSAGE The given URI https://jakarta.ee/xml/ns/validation/validation-configuration-3.0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-10-23 14:15:37.984
+!MESSAGE The given URI http://xmlns.jcp.org/xml/ns/javaee/web-facesconfig_2_1.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
